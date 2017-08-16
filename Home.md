@@ -6,6 +6,11 @@ I want to insert the link [here](https://google.com).
 
 *my italic span*
 **my bold text**
+`<span>to do</span>`
+
+actual URL <http://svilake.com>
+
+![alt-text](http://svialke.com/images/logo.png)
 
 ***
 

@@ -4,7 +4,7 @@ My simple paragraph
 
 ***
 
-    <script>document.write('Hello, World!');</script>
+<script>document.write('Hello, World!');</script>
 
 * row 1
 * row 2

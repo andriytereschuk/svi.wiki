@@ -10,7 +10,7 @@ I want to insert the link [here](https://google.com).
 
 actual URL <http://svilake.com>
 
-!(http://svilake.com/images/logo.png)
+![](http://svilake.com/images/logo.png)
 
 ***
 
